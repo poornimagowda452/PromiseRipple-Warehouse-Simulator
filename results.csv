@@ -1,0 +1,4 @@
+Algorithm,LateOrders
+FIFO,5
+EARLIEST_DEADLINE,1
+LEAST_SLACK,1
